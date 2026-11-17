@@ -8,7 +8,9 @@
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
   "prCreation": "immediate",
-  "dependencyDashboard": false,
+  "dependencyDashboard": {
+    "enabled": false
+  },
   "platformAutomerge": false,
   "rebaseWhen": "behind-base-branch",
   "configMigration": true,
