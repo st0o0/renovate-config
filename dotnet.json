@@ -11,20 +11,28 @@
       "sourceUrl": "https://github.com/NoNeedConcept/terp"
     },
     {
-      "description": "Group all Microsoft NuGet packages",
-      "groupName": "microsoft",
-      "matchPackageNames": ["/^Microsoft\\./"]
+      "description": ".NET-aligned minor+patch: group and automerge (safe fallback path)",
+      "groupName": "dotnet-minor",
+      "matchManagers": ["nuget"],
+      "matchPackageNames": ["/^Microsoft\\./", "Npgsql", "/^Npgsql\\./", "/^System\\./"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "minimumReleaseAge": "3 days",
+      "automerge": true,
+      "automergeType": "pr"
+    },
+    {
+      "description": ".NET-aligned major: grouped, never automerged (ship together with .NET SDK upgrade)",
+      "groupName": "dotnet-major",
+      "matchManagers": ["nuget"],
+      "matchPackageNames": ["/^Microsoft\\./", "Npgsql", "/^Npgsql\\./", "/^System\\./"],
+      "matchUpdateTypes": ["major"],
+      "automerge": false
     },
     {
       "description": "Group Akka.* packages (must stay version-aligned)",
       "groupName": "akka",
       "matchPackageNames": ["/^Akka(\\.|$)/"],
       "sourceUrl": "https://github.com/akkadotnet/akka.net"
-    },
-    {
-      "description": "Group EF Core + Npgsql provider (must stay compatible)",
-      "groupName": "efcore",
-      "matchPackageNames": ["/^Microsoft\\.EntityFrameworkCore/", "/^Npgsql\\.EntityFrameworkCore/"]
     },
     {
       "description": ".NET SDK (global.json): managed manually",
