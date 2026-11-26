@@ -18,7 +18,8 @@
       "description": "Automerge minor+patch Docker image updates after CI passes",
       "matchManagers": ["dockerfile", "docker-compose"],
       "matchUpdateTypes": ["minor", "patch"],
-      "minimumReleaseAge": "3 days",
+      "minimumReleaseAge": "1 day",
+      "separateMultipleMinor": false,
       "minimumReleaseAgeBehaviour": "timestamp-optional",
       "automerge": true,
       "automergeType": "pr"
