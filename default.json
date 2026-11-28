@@ -41,10 +41,10 @@
       "automergeType": "pr"
     },
     {
-      "description": "Own reusable workflows are consumed from @main on purpose -- never pin them to a digest",
+      "description": "Own reusable workflows: roll out new releases without the release-age wait",
       "matchManagers": ["github-actions"],
       "matchPackageNames": ["/^st0o0\\/github-workflows(\\/|$)/"],
-      "pinDigests": false
+      "minimumReleaseAge": "0 days"
     }
   ]
 }
