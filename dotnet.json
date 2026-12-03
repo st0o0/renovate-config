@@ -29,9 +29,10 @@
       "automerge": false
     },
     {
-      "description": "Group Akka.* packages (must stay version-aligned)",
+      "description": "Group Akka.* packages (must stay version-aligned, published in waves across akkadotnet repos)",
       "groupName": "akka",
       "matchPackageNames": ["/^Akka(\\.|$)/"],
+      "minimumReleaseAge": "3 days",
       "sourceUrl": "https://github.com/akkadotnet/akka.net"
     },
     {
