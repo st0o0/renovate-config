@@ -42,6 +42,11 @@
       "enabled": false
     },
     {
+      "description": "Group Serilog packages (sinks + enrichers depend on core, must ship together)",
+      "groupName": "serilog",
+      "matchPackageNames": ["/^Serilog(\\.|$)/"]
+    },
+    {
       "description": "Group OpenTelemetry packages (core + contrib must stay version-aligned)",
       "groupName": "opentelemetry",
       "matchPackageNames": ["/^OpenTelemetry\\./"]
