@@ -82,6 +82,12 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "description": "Minimum-version ranges ([x,) or [x,y)) are deliberate floors for library consumers -- never raise them automatically",
+      "matchManagers": ["nuget"],
+      "matchCurrentValue": "/^\\[/",
+      "enabled": false
     }
   ]
 }
